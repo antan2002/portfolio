@@ -67,7 +67,11 @@ export const DATA = {
     { href: "/", icon: HomeIcon, label: "Home" },
     { href: "/#work", icon: BriefcaseIcon, label: "Work Experience" },
     { href: "/#projects", icon: FolderKanbanIcon, label: "Projects" },
-    { href: "/resume", icon: FileTextIcon, label: "Resume" },
+    {
+      href: "https://drive.google.com/file/d/1_WF6HRbg04PgB2yRNzwFZB4kZc5pnLsW/view",
+      icon: FileTextIcon,
+      label: "Resume",
+    },
   ],
   contact: {
     email: "antanroy2002@gmail.com",
@@ -116,6 +120,18 @@ export const DATA = {
 
   work: [
     {
+      company: "The Order AI",
+      href: "https://theorder.ai/",
+      badges: [],
+      location: "Remote",
+      title: "Software Engineer",
+      logoUrl: "/theorder.png",
+      start: "Aug 2026",
+      end: "Present",
+      description:
+        "Software Engineer building AI-driven systems, full-stack applications, and backend infrastructure.",
+    },
+    {
       company: "Nrolled",
       href: "https://nrolled.com/",
       badges: [],
@@ -156,7 +172,7 @@ export const DATA = {
     {
       school: "Maulana Abul Kalam Azad University of Technology",
       href: "https://makautwb.ac.in/",
-      degree: "B.Tech in Computer Science (CGPA: 7.84)",
+      degree: "B.Tech in Computer Science (CGPA: 8.2)",
       logoUrl: "/makut.png",
       start: "2023",
       end: "2026",
@@ -171,6 +187,34 @@ export const DATA = {
     },
   ],
   projects: [
+    {
+      title: "Flind",
+      href: "https://github.com/antan2002/flind",
+      dates: "July 2026 - Present",
+      active: true,
+      description:
+        "AI-powered cloud IDE for building, editing, and deploying full-stack applications in the browser. Features multi-agent orchestration, CodeMirror 6 editor with Cmd+K inline editing, WebContainer in-browser execution, and multi-provider AI support.",
+      technologies: [
+        "Next.js 16",
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS",
+        "Convex",
+        "Inngest",
+        "WebContainers",
+        "CodeMirror",
+        "Clerk",
+      ],
+      links: [
+        {
+          type: "Source",
+          href: "https://github.com/antan2002/flind",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "/flind.jpg",
+      video: "",
+    },
     {
       title: "Assistance",
       href: "https://github.com/antan2002/assistance",
